@@ -272,6 +272,7 @@ async function sendToDeepSeek(btcDailyData, btcHourlyData, positions, funds, exe
             - You can send an order up to 10 times bigger than your funds allow because you are trading 10x BTC future contracts
             - Always consider: volatility, trends, and execution history
             - Prioritize high-probability profit opportunities over frequent trading
+            - A trade costs around 5 cents 
 
             ======= EXECUTION HISTORY =======
             ${formattedHistory}
